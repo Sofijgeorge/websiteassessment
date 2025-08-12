@@ -1,0 +1,32 @@
+*
+{
+    box-sizing: border-box;
+}
+logo 
+{
+    width:20%;
+    height: 20%;
+    text-align: center;
+    background-color: white;
+    color: black;   
+    padding-left: 30pt
+}
+nav
+{
+float: left;
+background-color: white;
+color: black;
+padding-left: 50pt;
+}
+main
+{
+    padding-left: 50pt;
+    width:100%;
+    height: auto;
+    float: left;
+}
+a
+{
+    color:black;
+    font-size: large;
+}
